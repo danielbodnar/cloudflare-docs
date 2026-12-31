@@ -5678,7 +5678,7 @@ packages:
     engines: {node: '>=6'}
 
   tar@7.5.16:
-    resolution: {integrity: sha512-56adEpPMouktRlBLXiaYFFzZ/3+JXa8P9n7WbR+ibIjtviN55mEaOkiysCnPnWm+7kkui1Dn8J9l+g6zV8731w==}
+    resolution: {integrity: sha512-NnQEKbRRAS4YX27oz5W27CJLic7/RtnvmO7PZak2KJ2rJbTgkR9KP5esX19YAqaSkbWKi0vjmWvzTbbYJd8zeg==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.16/ddfa44e9-cf8f-4437-80ed-1ce01b92d25f/80b48d51-4762-4d2d-ac9c-35ec55239cae/tar-7.5.16.tgz}
     engines: {node: '>=18'}
 
   terminal-link@5.0.0:
